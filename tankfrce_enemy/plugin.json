@@ -1,0 +1,10 @@
+{
+	"plugin": {
+		"name": "tankfrce_enemy",
+		"description": "Tank Force Enemy Controller (MAME P1-P10 / Joystick Support)",
+		"version": "0.2.0",
+		"author": "ycl0120",
+		"type": "plugin",
+		"start": "false"
+	}
+}

@@ -1,0 +1,28 @@
+name: Feature Request / Game Port Idea
+description: Suggest an improvement or share ideas for porting enemy control to other MAME games
+title: "[Idea]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Got an idea for `tankfrce_enemy` or want to discuss porting this "Play as the Enemy" concept to another classic MAME arcade game? Share it here!
+  - type: input
+    id: target_game
+    attributes:
+      label: Target Game & MAME ROM Name (if applicable)
+      placeholder: e.g. Tank Force (tankfrce) or another MAME game
+    validations:
+      required: false
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Describe your idea or request
+      description: What behavior, feature, or game port would you like to see?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context / Memory Notes (Optional)
+      description: Any RAM addresses, MAME driver notes, or references that might help.

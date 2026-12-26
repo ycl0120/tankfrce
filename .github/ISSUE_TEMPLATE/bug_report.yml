@@ -1,0 +1,57 @@
+name: Bug Report
+description: Report a bug or unexpected behavior with tankfrce_enemy
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue! Please fill in the details below so we can reproduce and investigate it.
+        *(Note: Please do NOT post links to copyrighted game ROMs.)*
+  - type: input
+    id: mame_version
+    attributes:
+      label: MAME Version
+      description: Which version of MAME are you running? (Requires 0.289+)
+      placeholder: e.g. 0.289
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating System
+      options:
+        - Windows 11
+        - Windows 10
+        - Linux
+        - macOS
+    validations:
+      required: true
+  - type: input
+    id: rom_name
+    attributes:
+      label: ROM Set Name
+      description: Exact MAME driver/ROM short name (e.g. tankfrce, tankfrcej, tankfrce4)
+      placeholder: tankfrce
+    validations:
+      required: true
+  - type: input
+    id: plugin_version
+    attributes:
+      label: Plugin Version
+      placeholder: e.g. v0.2.0
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug, which stage/enemy type it happened on, and steps to reproduce it.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Console / Debug Output (Optional)
+      description: If you set DEBUG = true in init.lua, paste any console output here.
+      render: text
